@@ -3,6 +3,7 @@
 Documentation essentielle :
 
 - [Installation](INSTALLATION.md)
+- [Installation locale (PC)](LOCAL_INSTALL.md)
 - [Architecture & flux réseau](docs/architecture.md)
 - [Dossier d'exploitation](docs/exploitation.md)
 
