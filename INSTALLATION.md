@@ -2,6 +2,8 @@
 
 Ce document décrit l'installation et l'exploitation de la plateforme sur OpenShift.
 
+> Pour une installation locale (PC), consultez : [LOCAL_INSTALL.md](LOCAL_INSTALL.md).
+
 ## Prérequis
 
 - OpenShift 4.x (ou Kubernetes compatible)
